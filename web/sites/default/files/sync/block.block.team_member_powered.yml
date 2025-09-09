@@ -1,0 +1,22 @@
+uuid: 946376b1-2fc7-4170-a9f8-bf7375a63d2b
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - team_member
+_core:
+  default_config_hash: eYL19CLDyinGTWYQfBD1DswWzglEotE_kHnHx3AxTXM
+id: team_member_powered
+theme: team_member
+region: sidebar_first
+weight: 0
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Powered by Drupal'
+  label_display: '0'
+  provider: system
+visibility: {  }

@@ -1,0 +1,20 @@
+uuid: da6f1fa5-03e9-4d22-846d-bea657167fd4
+langcode: en
+status: true
+dependencies:
+  theme:
+    - team_member
+_core:
+  default_config_hash: 6aOgWsNTXjqrDm98TXSAjP6qd2nCijD1xw45MrnbK-Y
+id: team_member_page_title
+theme: team_member
+region: sidebar_first
+weight: -5
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

@@ -1,0 +1,10 @@
+{% set bg = content.field_background_color|render|striptags|trim ?: 'default' %}
+<article class="tm tm--{{ bg }}">
+  <div class="tm__image">{{ content.field_image }}</div>
+  <div class="tm__body">
+    <h3 class="tm__name">{{ content.field_name }}</h3>
+    {% if content.field_title %}<p class="tm__title">{{ content.field_title }}</p>{% endif %}
+    {% if content.field_bio %}<div class="tm__bio">{{ content.field_bio }}</div>{% endif %}
+    {% if content.field_link %}<p class="tm__link">{{ content.field_link }}</p>{% endif %}
+  </div>
+</article>

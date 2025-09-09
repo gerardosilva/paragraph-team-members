@@ -1,0 +1,28 @@
+{#
+  Node: Landing Page
+  Flex layout for Team Member paragraphs based on field_layout (col1..col4)
+#}
+{% set layout_value = node.field_layout.value|default('col3') %}
+{% set allowed = ['col1','col2','col3','col4'] %}
+{% if layout_value not in allowed %}
+  {% set layout_value = 'col3' %}
+{% endif %}
+{% set col_map = {
+  'col1':'cols-1',
+  'col2':'cols-2',
+  'col3':'cols-3',
+  'col4':'cols-4'
+} %}
+{% set list_classes = [ 'tm-list', 'tm-list--' ~ col_map[layout_value] ] %}
+
+<article{{ attributes }}>
+  {% if label %}
+    <h1{{ title_attributes }}>{{ label }}</h1>
+  {% endif %}
+
+  <div class="{{ list_classes|join(' ') }}">
+    {{ content.field_section }}
+  </div>
+
+  {{ content|without('field_section','field_layout') }}
+</article>

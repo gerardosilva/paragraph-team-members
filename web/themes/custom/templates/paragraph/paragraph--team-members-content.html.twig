@@ -1,0 +1,5 @@
+{% set layout = content.field_layout|render|striptags|trim ?: '3col' %}
+{% set gap = content.field_gap|render|striptags|trim ?: 'md' %}
+<section class="tm-grid tm-grid--{{ layout }} tm-grid--gap-{{ gap }}">
+  {{ content.field_members }}
+</section>

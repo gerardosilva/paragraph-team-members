@@ -1,0 +1,22 @@
+uuid: 2fb25896-44a1-4b09-9556-9971733c4a4c
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - team_member
+_core:
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: team_member_content
+theme: team_member
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

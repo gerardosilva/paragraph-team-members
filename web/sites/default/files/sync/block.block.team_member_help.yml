@@ -1,0 +1,22 @@
+uuid: e30c014b-b8c2-4e67-b831-b693a19f38e9
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - team_member
+_core:
+  default_config_hash: VfPFqqxfkomud5CO8DUijw85QIl9GIxh_nIxLOYESxg
+id: team_member_help
+theme: team_member
+region: sidebar_first
+weight: 0
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

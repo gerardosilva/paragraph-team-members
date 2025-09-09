@@ -1,0 +1,22 @@
+uuid: d7d14644-5c43-46d6-a198-aa3582a8acdb
+langcode: en
+status: true
+dependencies:
+  theme:
+    - team_member
+_core:
+  default_config_hash: ydSxdq7R66I8UMC460rOzlfzvlUL4VRbdwc6z9DWaUI
+id: team_member_secondary_local_tasks
+theme: team_member
+region: highlighted
+weight: -2
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Secondary tabs'
+  label_display: '0'
+  provider: core
+  primary: false
+  secondary: true
+visibility: {  }

@@ -1,0 +1,31 @@
+uuid: 62e700f4-5092-40b7-8b95-017f08bf2f44
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_section
+    - node.type.landing_page
+    - paragraphs.paragraphs_type.team_member
+  module:
+    - entity_reference_revisions
+id: node.landing_page.field_section
+field_name: field_section
+entity_type: node
+bundle: landing_page
+label: Section
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      team_member: team_member
+    negate: 0
+    target_bundles_drag_drop:
+      team_member:
+        weight: 3
+        enabled: true
+field_type: entity_reference_revisions

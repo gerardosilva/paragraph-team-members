@@ -1,0 +1,82 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Composer dependencies
+/vendor/
+
+# Drupal core & contributed (managed by Composer)
+/web/core/
+/web/modules/contrib/
+/web/profiles/contrib/
+/web/themes/contrib/
+/web/libraries/
+
+# Custom code is kept
+!web/modules/custom/
+!web/themes/custom/
+!web/profiles/custom/
+
+# Drupal generated files (public files directory)
+/web/sites/default/files/*
+# Keep exported configuration sync dir
+!web/sites/default/files/sync/
+!web/sites/default/files/sync/**
+# Keep README if present
+!web/sites/default/files/README.txt
+
+# Ignore aggregated assets & temp
+/web/sites/default/files/js/
+/web/sites/default/files/css/
+/web/sites/default/files/php/
+
+# Settings & local overrides (do not commit secrets)
+/web/sites/*/settings.local.php
+/web/sites/*/services.local.yml
+/web/sites/*/services.dev.yml
+/web/sites/*/settings.php
+/web/sites/*/services.yml
+
+# Drush backups
+/drush-backups/
+
+# Node / front-end build artifacts
+node_modules/
+**/node_modules/
+**/dist/
+**/build/
+.sass-cache/
+*.map
+
+# Logs
+*.log
+php_errors.log
+
+# Cache / transient
+cache/
+/tmp/
+
+# Database dumps (keep the curated one only)
+*.sql
+*.sql.gz
+!db/database.sql.gz
+
+# Patches (adjust if you want to track them)
+# *.patch
+
+# Misc
+.env
+.env.*
+/.idea/
+/.fleet/
+
+# Prevent committing composer downloaded scaffold overrides
+/web/.ht.router.php
+
+# Ignore PHPUnit result cache if tests added later
+.phpunit.result.cache
+

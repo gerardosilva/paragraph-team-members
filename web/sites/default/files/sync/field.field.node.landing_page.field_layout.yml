@@ -1,0 +1,21 @@
+uuid: 0ef1e232-1bcf-4129-bafe-bd4c2e0a2859
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_layout
+    - node.type.landing_page
+  module:
+    - options
+id: node.landing_page.field_layout
+field_name: field_layout
+entity_type: node
+bundle: landing_page
+label: Layout
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,23 @@
+uuid: f6968972-d30d-4fe1-a175-603db01b6464
+langcode: en
+status: true
+dependencies:
+  module:
+    - search
+  theme:
+    - team_member
+_core:
+  default_config_hash: pbbed0hdqGDF-_QWVVTWRAwgDIotFuAvWH5mWUZu0fA
+id: team_member_search_form_wide
+theme: team_member
+region: secondary_menu
+weight: -5
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: 'Search form (wide)'
+  label_display: '0'
+  provider: search
+  page_id: null
+visibility: {  }

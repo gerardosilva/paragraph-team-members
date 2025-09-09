@@ -1,0 +1,22 @@
+uuid: 69eddd56-bc30-4d9b-9fc9-1667def5e15d
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - team_member
+_core:
+  default_config_hash: VhBzWb7lMRtIOg9G7VSw_0uopi-7zXeHq4vXqqV1HFE
+id: team_member_breadcrumbs
+theme: team_member
+region: breadcrumb
+weight: 0
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

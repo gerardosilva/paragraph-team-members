@@ -1,0 +1,6 @@
+name: Olivero Subtheme
+type: theme
+base theme: olivero
+core_version_requirement: ^11
+libraries:
+  - team_member/global

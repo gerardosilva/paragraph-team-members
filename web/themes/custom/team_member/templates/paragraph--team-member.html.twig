@@ -1,0 +1,27 @@
+{#
+  Paragraph: Team Member
+  Adds background modifier class based on field_background_color (default, light, dark, brand)
+  Wraps image for styling and hides the background color field output.
+#}
+{%
+  set bg_value = paragraph.field_background_color.value|default('default')
+%}
+{# Whitelist allowed values to avoid unexpected classes #}
+{% set allowed = ['default','light','dark','brand'] %}
+{% if bg_value not in allowed %}
+  {% set bg_value = 'default' %}
+{% endif %}
+{# Build classes #}
+{% set classes = [ 'tm', 'tm--' ~ bg_value ] %}
+
+<article{{ attributes.addClass(classes) }}>
+  {# Image #}
+  {% if content.field_image %}
+    <div class="tm__image">{{ content.field_image }}</div>
+  {% endif %}
+  <div class="tm__content">
+    {# Render remaining fields except ones we wrap/hide #}
+    {{ content|without('field_image','field_background_color') }}
+  </div>
+</article>
+
